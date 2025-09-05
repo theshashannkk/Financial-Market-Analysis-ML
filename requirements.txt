@@ -1,0 +1,9 @@
+
+yfinance
+pandas
+numpy
+scikit-learn
+joblib
+requests
+# Optional for LSTM model
+tensorflow
