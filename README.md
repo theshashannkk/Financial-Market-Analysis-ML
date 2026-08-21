@@ -428,7 +428,7 @@ to build a production-style solution for intelligent market forecasting.
 
 - 🐙 **GitHub:** https://github.com/theshashannkk
 - 💼 **LinkedIn:** https://www.linkedin.com/in/theshashannkk 
-- 📧 **Email:** mailto: theshashannkk@gmail.com
+- 📧 **Email:** [theshashannkk@gmail.com](mailto:theshashannkk@gmail.com)
 
 ---
 
